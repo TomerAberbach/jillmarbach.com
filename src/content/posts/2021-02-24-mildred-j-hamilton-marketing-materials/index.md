@@ -13,6 +13,7 @@ tags:
   - law
 cover: ./asset-6.png
 ---
+
 ![MJH logo](./asset-6.png "MJH Logo")
 
 ![Business card](./d941d921-d7a2-423e-aa77-a0086f0dc51d.jpeg "Business Card")
@@ -21,6 +22,6 @@ cover: ./asset-6.png
 
 ![Contact page screenshot](./www.mjhamiltonesq.com_contact.html.webp "www.mjhamitlonesq.com")
 
-I was hired to design the logo, business cards, letterhead, and website for a local attorney, Mildred J. Hamilton. The designs are professional to reflect the industry she is in but still include fun colors and icons. Her full website can be found at [www.mjhamiltonesq.com](https://www.mjhamiltonesq.com).
+I was hired to design the logo, business cards, letterhead, and website for a local attorney, Mildred J. Hamilton. The designs are professional to reflect the industry she is in but still include fun colors and icons. Her full website can be found at [www.mjhamiltonesq.com](https://mjhamiltonesq.com).
 
-*Made with Illustrator, HTML and CSS*
+_Made with Illustrator, HTML and CSS_
