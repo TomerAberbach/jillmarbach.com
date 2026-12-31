@@ -8,9 +8,10 @@ tags:
   - play
   - fiction
 ---
-*Madame Astra’s Sensational Psychic Shop* is a one act play thatfollows Hazel and Isaac on their first date to visit a psychic. Isaac couldn’t be more excited to get his future told and potentially find love, but things get derailed when he realizes Hazel doesn’t feel the same way. When Madame Astra reveals that Hazel is hiding something from her date, it starts to look like this first date might be the couple’s last. 
 
-**[Read the full play here](https://drive.google.com/file/d/1a8XyIjFnCF4WCTJtxTCim9L12MSeYpoY/view?usp=sharing)** and see an excerpt below.
+_Madame Astra’s Sensational Psychic Shop_ is a one act play thatfollows Hazel and Isaac on their first date to visit a psychic. Isaac couldn’t be more excited to get his future told and potentially find love, but things get derailed when he realizes Hazel doesn’t feel the same way. When Madame Astra reveals that Hazel is hiding something from her date, it starts to look like this first date might be the couple’s last. 
+
+**[Read the full play here](https://drive.google.com/file/d/1gcpxPrGXiPICcrCTtWqxlUkukJTAjjpn/view?usp=sharing)** and see an excerpt below.
 
 ASTRA: Hello, hello! My apologies for the wait.
 
@@ -44,6 +45,6 @@ ISAAC: Let’s do it!
 
 ASTRA: I love the enthusiasm. I have a feeling you want to go first.
 
-ISAAC: *(Loudly whispers to Hazel)* She knew!
+ISAAC: _(Loudly whispers to Hazel)_ She knew!
 
 HAZEL: She sure did.
